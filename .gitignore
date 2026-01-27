@@ -1,0 +1,25 @@
+#All the folders __pycache__:
+__pycache__/
+
+#All the files pyc:
+*.pyc
+
+#All the folders venv:
+venv/
+
+#All hidden folders .venv:
+.venv/
+
+#All the folders env:
+env/
+
+#.vscode folder:
+.vscode/
+
+#Test:
+tests/
+
+#Pyinstaller:
+build/
+dist/
+*.spec
